@@ -10,3 +10,5 @@ Healer: These kind souls can manifest Divine Power to cure the wounds and ailmen
 Defensive Caster: These hardened minds focus Divine Power to protect themselves and others. They utilize their skills to prevent and minimise harm, and can ultimately negate the advancements of any foe.
 
 Offensive Caster: These enspirited fighters channel Divine Power to smite his or her opposition. Be it through physical confrontation or long range attacks, the result is the same: Only this individual will remain standing.
+
+* [Getting Started in the mod](https://github.com/Tamaized/AoV/wiki/Getting-Started)
